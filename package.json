@@ -1,0 +1,9 @@
+{
+  "name": "contractlens-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Honest AI Clause Risk & Negotiation Redline Studio built for AI OpenBuild",
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs"
+  }
+}
