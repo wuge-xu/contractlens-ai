@@ -1,5 +1,8 @@
 # ContractLens AI
 
+
+> **Pro Commercial Kits & Support**: Looking for ready-to-deploy ZIP bundles, pre-verified test suites, and commercial-use templates? Check out our [Gumroad Engineering Store](https://chatterbox457.gumroad.com) ([\PLE-VerifyPro Suite\](https://chatterbox457.gumroad.com/l/nszjie) · [\Python Automation & Data QA Kit\](https://chatterbox457.gumroad.com/l/yuapxa)) or support on [Ko-fi](https://ko-fi.com/wugexu).
+
 > **AI OpenBuild Hackathon Submission** — An honest, zero-backend **Clause Risk & Negotiation Redline Studio** combining deterministic negation-guarded rules with optional BYOK live LLM synthesis.
 
 ## Live Demo
