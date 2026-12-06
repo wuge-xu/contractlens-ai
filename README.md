@@ -1,3 +1,6 @@
+> **Try Live Browser Contract Risk Auditor (Zero Install, 100% Client-Side):** https://wuge-xu.github.io/contract-guard.html
+> **Commercial ContractLens AI + PatchPilot Audit Kit ($24):** https://chatterbox457.gumroad.com/l/lxddv
+
 # ContractLens AI
 
 
